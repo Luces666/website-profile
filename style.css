@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    min-height: 100%;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    line-height: 1.6;
+}
+
+header{
+    background-color: #1bc475;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin-top: 15px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+main{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex: 1;
+}
+
+.content{
+    flex: 3;
+}
+
+article{
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+article h2{
+    margin-bottom: 10px;
+}
+
+aside{
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: justify;
+    height: fit-content;
+}
+
+aside img{
+    display: block;
+    margin: 0 auto 15px;
+    width: 180px;
+    border-radius: 10px;
+}
+
+aside p{
+    margin: 8px 0;
+}
+
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
+@media screen and (max-width: 768px){
+
+    main{
+        flex-direction: column;
+    }
+
+    nav ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
